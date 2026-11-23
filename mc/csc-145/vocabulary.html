@@ -3,7 +3,7 @@
   Reading: Vocabulary
   Chapter: Vibe Coding
 
-  GENERATED FILE - do not edit. Built 2026-11-04 by build/build.py from
+  GENERATED FILE - do not edit. Built 2026-11-23 by build/build.py from
   chapters/shared/vocabulary.html. Edit the source, or shared/lab.css and shared/lab.js,
   and rebuild. Anything changed here is overwritten on the next build.
 
@@ -1144,7 +1144,7 @@ div.note > :last-child { margin-bottom: 0; }
 <div class="vocab-search">
   <label for="vocab-filter">Find a term</label>
   <input type="search" id="vocab-filter" placeholder="Type to filter…" autocomplete="off">
-  <span class="vocab-count" id="vocab-count" aria-live="polite">162 terms</span>
+  <span class="vocab-count" id="vocab-count" aria-live="polite">194 terms</span>
 </div>
 <nav class="letters" aria-label="Jump to a letter"><a href="#letter-%">%</a> <a href="#letter-<"><</a> <a href="#letter-A">A</a> <a href="#letter-B">B</a> <a href="#letter-C">C</a> <a href="#letter-D">D</a> <a href="#letter-E">E</a> <a href="#letter-F">F</a> <a href="#letter-G">G</a> <a href="#letter-H">H</a> <a href="#letter-I">I</a> <a href="#letter-J">J</a> <a href="#letter-K">K</a> <a href="#letter-L">L</a> <a href="#letter-M">M</a> <a href="#letter-N">N</a> <a href="#letter-O">O</a> <a href="#letter-P">P</a> <a href="#letter-Q">Q</a> <a href="#letter-R">R</a> <a href="#letter-S">S</a> <a href="#letter-T">T</a> <a href="#letter-U">U</a> <a href="#letter-V">V</a> <a href="#letter-W">W</a></nav>
 
@@ -1154,6 +1154,14 @@ div.note > :last-child { margin-bottom: 0; }
   <p>Web addresses cannot contain spaces, so a space is written as <code>%20</code>. Other awkward characters get codes too. You can type a normal space in the address bar and the browser swaps it in for you; a well-made page turns it back into a space.</p>
 </article>
 <h2 class="letter-head" id="letter-<"><</h2>
+<article class="term" id="env-file" data-search=".env and environment variables .env .env.example environment variable environment variables">
+  <h3><code>.env</code> and environment variables</h3>
+  <p>The professional place to keep secrets like API keys: in the server's settings, not in the code. <code>.env.example</code> is a template that shows which secrets an app needs, with placeholders instead of the real ones. The code asks for a secret by name, like <code>process.env.GEMINI_API_KEY</code>.</p>
+</article>
+<article class="term" id="gitignore" data-search=".gitignore .gitignore">
+  <h3><code>.gitignore</code></h3>
+  <p>A list of files that must never be uploaded to a code repository - a file of real secrets most of all. Build mode apps come with one already.</p>
+</article>
 <article class="term" id="anchor" data-search="&lt;a&gt; ">
   <h3><code>&lt;a&gt;</code></h3>
   <p>The link tag. It has two separate parts: <code>href</code>, which says where it goes and is for the browser, and the words between the tags, which are what a person sees and clicks. Change either without touching the other.</p>
@@ -1230,6 +1238,10 @@ div.note > :last-child { margin-bottom: 0; }
 }</pre>
   <p>It is written in JSON, not JavaScript, which matters more than it sounds.</p>
 </article>
+<article class="term" id="web-manifest" data-search="manifest.json manifest.json manifest the manifest web app manifest">
+  <h3><code>manifest.json</code></h3>
+  <p>The note on the front of a folder. For an installable app it gives the app's name, its icons, where it starts, and <code>"display": "standalone"</code> so it opens in its own window. (In the extensions chapter, the same file name did the same kind of job for an extension.) It is JSON: no comments, no trailing commas, double quotes only.</p>
+</article>
 <article class="term" id="request-animation-frame" data-search="requestanimationframe requestanimationframe">
   <h3><code>requestAnimationFrame</code></h3>
   <p>The browser's way of saying <em>"just before you next redraw the screen, run this."</em> The code it runs ends by asking again, which is what makes the loop. It pauses by itself in a tab you are not looking at.</p>
@@ -1253,9 +1265,25 @@ div.note > :last-child { margin-bottom: 0; }
   <p>What assistive technology calls something. It comes from a label, an <code>aria-label</code>, alt text, or the words inside the element - and when there is none, a control is announced as just "button" or "text box", which tells the person nothing at all.</p>
   <p>You can see it for any element in Developer Tools: Elements panel, then the Accessibility tab in the sidebar.</p>
 </article>
+<article class="term" id="add-to-home-screen" data-search="add to home screen add to home screen add to home screen home screen">
+  <h3>Add to Home Screen</h3>
+  <p>How you install a web app on a phone: on an iPhone, the Share button then <em>Add to Home Screen</em>; on Android, Chrome's menu then <em>Install app</em> or <em>Add to Home screen</em>. It only works from a real <code>https://</code> address.</p>
+</article>
+<article class="term" id="ai-tech-stack" data-search="ai tech stack ai tech stack tech stack">
+  <h3>AI tech stack</h3>
+  <p>The set of tools you use together, each for the job it does best - here, an image AI for the icon, a small tool to resize it, your usual AI for the code, and GitHub to put it online. Choosing the right AI for each step, instead of forcing one to do everything, is a real skill.</p>
+</article>
 <article class="term" id="animation-loop" data-search="animation loop animation loop">
   <h3>Animation loop</h3>
   <p>How anything moves on a screen: about sixty times a second, work out how much time has passed, move everything a little, check what touched what, wipe the canvas, and paint it all again. In a game it is called the game loop.</p>
+</article>
+<article class="term" id="api-key" data-search="api key api key api keys">
+  <h3>API key</h3>
+  <p>A long, password-like string that proves which account an app's requests come from. Every request made with your key counts against your account - so anyone who has it can use your account. Never put one in front-end code: anything in a web page can be read by anyone who visits.</p>
+</article>
+<article class="term" id="app-icon" data-search="app icon app icon app icons icon-192.png icon-512.png apple-touch-icon">
+  <h3>App icon</h3>
+  <p>The picture on the home screen. An installable app needs it at exactly 192 by 192 and 512 by 512 pixels, named in the manifest. iPhones look for their own line, <code>apple-touch-icon</code>, in the page. Simple, bold, no words: it ends up the size of a fingertip.</p>
 </article>
 <article class="term" id="application-tab" data-search="application tab application tab">
   <h3>Application tab</h3>
@@ -1284,6 +1312,10 @@ div.note > :last-child { margin-bottom: 0; }
   <h3>Backup</h3>
   <p>A copy of your data kept somewhere else, so losing the original is not a disaster. Browser storage can be emptied in one click; an exported file in a safe place cannot.</p>
 </article>
+<article class="term" id="balancing" data-search="balancing balancing balance the game">
+  <h3>Balancing</h3>
+  <p>Adjusting the numbers in a game - prices, speeds, lives, rewards - until it feels right. Patient, unglamorous, and most of a game designer's job. Keeping those numbers in one settings list at the top makes it a hand edit.</p>
+</article>
 <article class="term" id="body" data-search="&lt;body&gt; … &lt;/body&gt; ">
   <h3>&lt;body&gt; … &lt;/body&gt;</h3>
   <p>Everything a visitor can see: headings, paragraphs, buttons, images, links. The <code>&lt;script&gt;</code> usually sits at the very end of the body.</p>
@@ -1306,6 +1338,10 @@ Canandaigua, NY 14424</pre>
   <h3>Browser extension</h3>
   <p>A small program that adds something to your browser, or changes pages you visit. It is not a web page and it is not an app you install on your computer: it is a <em>folder</em> of ordinary HTML, CSS and JavaScript, with one extra file on the front telling Chrome what it is allowed to do.</p>
   <p>The ad blockers, password managers and dark-mode buttons people install are all this shape.</p>
+</article>
+<article class="term" id="build-mode" data-search="build mode build mode">
+  <h3>Build mode</h3>
+  <p>The part of AI Studio where you describe an app and it writes every file, runs it, and lets you share or publish it. The apps it makes can call Gemini themselves, with the key kept safely on a server.</p>
 </article>
 <article class="term" id="button" data-search="&lt;button&gt; … &lt;/button&gt; ">
   <h3>&lt;button&gt; … &lt;/button&gt;</h3>
@@ -1334,6 +1370,10 @@ Canandaigua, NY 14424</pre>
 <article class="term" id="chrome-web-store" data-search="chrome web store chrome web store web store">
   <h3>Chrome Web Store</h3>
   <p>Where extensions normally come from. Putting one there costs a one-off developer fee and means waiting in a review queue, which is why most people's own tools never go in it. Extensions cannot run on the Web Store's own pages, so it is a bad place to test yours.</p>
+</article>
+<article class="term" id="clicker-game" data-search="clicker (idle) game clicker clicker game idle game">
+  <h3>Clicker (idle) game</h3>
+  <p>A game where you tap to earn, spend what you earn on things that earn for you, and watch the number climb - even while you are away. Cookie Clicker made the kind famous.</p>
 </article>
 <article class="term" id="collision" data-search="collision collision collisions collide">
   <h3>Collision</h3>
@@ -1379,6 +1419,10 @@ Canandaigua, NY 14424</pre>
   <h3>Coordinates</h3>
   <p>The address of a spot on a canvas: how far across, then how far down. The top-left corner is <code>(0, 0)</code>, and going <em>down</em> makes the second number bigger - the opposite of a graph in math class.</p>
 </article>
+<article class="term" id="core-loop" data-search="core loop core loop core loops">
+  <h3>Core loop</h3>
+  <p>The thing a player does again and again. Say it in one sentence and you understand the game: <em>guess a word, read the colors, guess better.</em> If the core loop is not fun, nothing added on top will save it - so build it first and play it.</p>
+</article>
 <article class="term" id="css" data-search="css css">
   <h3>CSS</h3>
   <p>The language that says what a page <em>looks like</em>: colors, sizes, fonts, spacing. It lives inside the <code>&lt;style&gt;</code> tag. In this course the AI writes almost all of it; you will learn to find the one line you want to change.</p>
@@ -1410,6 +1454,10 @@ February,388,295</pre>
 <article class="term" id="developer-mode" data-search="developer mode developer mode">
   <h3>Developer mode</h3>
   <p>A switch at the top right of <code>chrome://extensions</code>. With it on, you can load an extension from a folder on your own computer instead of installing one from the Chrome Web Store. Some school and work computers block it by policy, and when they do there is no way around it from inside the browser.</p>
+</article>
+<article class="term" id="difficulty-curve" data-search="difficulty curve difficulty curve difficulty">
+  <h3>Difficulty curve</h3>
+  <p>How a game gets harder as the player gets better: levels, a speed-up, Easy and Hard, a puzzle rating that grows. Too steep and people quit; too flat and they get bored.</p>
 </article>
 <article class="term" id="doctype" data-search="&lt;!doctype html&gt; ">
   <h3>&lt;!DOCTYPE html&gt;</h3>
@@ -1446,6 +1494,14 @@ February,388,295</pre>
   <h3>Filter (photo)</h3>
   <p>A rule that changes every pixel of a picture the same way. Black and white sets red, green and blue to one brightness number. Negative flips each number to 255 minus itself. A filter is arithmetic, done to every dot.</p>
 </article>
+<article class="term" id="finish-list" data-search="finish list finish list">
+  <h3>Finish list</h3>
+  <p>The things that turn a game that works into a game that feels finished: a start screen, Play again, a high score that remembers, pause, keyboard and touch, difficulty, juice, sharing a result. It is in section 7 of the games field guide.</p>
+</article>
+<article class="term" id="flow" data-search="flow flow">
+  <h3>Flow</h3>
+  <p>The feeling of being so absorbed that you lose track of time - when something is hard enough to need all your attention and not so hard that you give up. The psychologist Mihaly Csikszentmihalyi named it; game designers chase it.</p>
+</article>
 <article class="term" id="focus" data-search="focus focus focused">
   <h3>Focus</h3>
   <p>Where the keyboard currently is. Press Tab and focus moves to the next thing you can interact with. If something cannot take focus, a keyboard user cannot reach it, and for a lot of people that means it does not exist.</p>
@@ -1468,6 +1524,14 @@ February,388,295</pre>
   <h3>Game loop</h3>
   <p>The heartbeat of every game: a few lines that run about sixty times a second. Each time, they move things a little, check what touched what, and draw the new picture. Everything that seems to happen continuously in a game is really this loop running very fast.</p>
 </article>
+<article class="term" id="gemini" data-search="gemini gemini">
+  <h3>Gemini</h3>
+  <p>Google's family of AI models - the AI that answers in AI Studio, and the one your Build mode apps call.</p>
+</article>
+<article class="term" id="ai-studio" data-search="google ai studio ai studio google ai studio">
+  <h3>Google AI Studio</h3>
+  <p>Google's free, in-the-browser workbench for its Gemini AI models, at <code>aistudio.google.com</code>. The <strong>Playground</strong> is for steering an AI in a chat; <strong>Build mode</strong> turns a description into a working app with an AI inside it. You must be 18 or older to use it.</p>
+</article>
 <article class="term" id="gps-location" data-search="gps location (in a photo) gps location gps tab gps">
   <h3>GPS location (in a photo)</h3>
   <p>The latitude and longitude of where a photo was taken, saved in its EXIF information by most phones. Precise enough to find a front door. On a Mac, Preview's Inspector shows it; on Windows, the file's Properties, Details tab.</p>
@@ -1476,6 +1540,10 @@ February,388,295</pre>
 <article class="term" id="h1" data-search="&lt;h1&gt; … &lt;/h1&gt; ">
   <h3>&lt;h1&gt; … &lt;/h1&gt;</h3>
   <p>The biggest heading on a page. <code>&lt;h2&gt;</code> through <code>&lt;h6&gt;</code> are smaller headings, in order. Changing the words between the tags is the safest edit you can make.</p>
+</article>
+<article class="term" id="hallucination" data-search="hallucination hallucination hallucinated hallucinate hallucinates">
+  <h3>Hallucination</h3>
+  <p>When an AI produces something that sounds right and is not - an ingredient that is not in the fridge, a quiz answer that is wrong - in the same confident voice it uses when it is right. Inside an app, a stranger may not know enough to notice, so check what it says on things you know.</p>
 </article>
 <article class="term" id="hand-edit" data-search="hand edit hand edit hand edits">
   <h3>Hand edit</h3>
@@ -1488,6 +1556,10 @@ February,388,295</pre>
 <article class="term" id="heic" data-search="heic heic .heic">
   <h3>HEIC</h3>
   <p>The format iPhones save photos in. Browsers mostly cannot show it, and renaming the file to <code>.jpg</code> does not help - the inside of the file has to be converted, not just the name. Export it as a JPG first.</p>
+</article>
+<article class="term" id="compulsion-loop" data-search="hooks (compulsion loops) compulsion loop compulsion loops hooks you hook you">
+  <h3>Hooks (compulsion loops)</h3>
+  <p>Design tricks that pull players back whether or not they are having fun: streaks you are afraid to break, daily rewards, random prizes, paying to skip a wait. Some are harmless; some are built to work on people who cannot easily stop.</p>
 </article>
 <article class="term" id="host-permission" data-search="host permission host permission host permissions">
   <h3>Host permission</h3>
@@ -1505,6 +1577,10 @@ February,388,295</pre>
 <article class="term" id="inspect" data-search="inspect inspect">
   <h3>Inspect</h3>
   <p>Right-click anything on a page and choose <strong>Inspect</strong> to see the exact line of code behind it, highlighted. The fastest way to find out what file name a broken picture is actually asking for.</p>
+</article>
+<article class="term" id="installable-app" data-search="installable app (pwa) installable app installable apps pwa pwas progressive web app progressive web apps">
+  <h3>Installable app (PWA)</h3>
+  <p>A web page that has told the browser <em>I am an app</em>, so the browser offers to put it on your home screen with its own icon, opening in its own window. It is still your page at your web address - no app store, no review, no fee. Professionals call it a <strong>progressive web app</strong>, or <strong>PWA</strong>.</p>
 </article>
 <article class="term" id="invented-package" data-search="invented libraries (slopsquatting) invented library invented package slopsquatting made-up library made up a name">
   <h3>Invented libraries (slopsquatting)</h3>
@@ -1527,6 +1603,10 @@ February,388,295</pre>
   <h3>JSON</h3>
   <p>A way of writing down information so a program can read it. It looks almost exactly like JavaScript and follows stricter rules: <strong>no comments</strong>, <strong>no comma after the last item</strong>, and <strong>double quotes only</strong>. Break one of those in a <code>manifest.json</code> and Chrome refuses the whole extension rather than loading a broken one.</p>
   <p>If you are unsure, paste it into the AI and ask <em>"is this valid JSON?"</em></p>
+</article>
+<article class="term" id="juice" data-search="juice juice juicy">
+  <h3>Juice</h3>
+  <p>Everything a game does to make an action feel satisfying - a bounce, a flash, a sound, a number that pops. It changes nothing about the rules and a lot about whether people keep playing. Keep it calm when a computer asks for reduced motion.</p>
 </article>
 <h2 class="letter-head" id="letter-K">K</h2>
 <article class="term" id="keep-everything" data-search="“keep everything else the same” keep everything else the same keep everything else exactly the same">
@@ -1598,6 +1678,14 @@ February,388,295</pre>
   <h3>Minified</h3>
   <p>Code squashed onto as few lines as possible, with the spaces and comments removed, so it downloads faster. The <code>.min</code> in <code>qrcode.min.js</code> means minified. It is for computers, not for reading.</p>
 </article>
+<article class="term" id="minimax" data-search="minimax minimax">
+  <h3>Minimax</h3>
+  <p>How a computer plays a board game well: it imagines every move it could make, every reply you could make, and so on a few moves deep, then picks the move that leaves it best off if you play your best too. Chess computers work this way. It is not the same kind of AI as the one you prompt.</p>
+</article>
+<article class="term" id="ai-model" data-search="model model models the model a model">
+  <h3>Model</h3>
+  <p>A particular trained AI. AI Studio lets you pick between several Gemini models: bigger ones are usually smarter and slower, smaller ones faster.</p>
+</article>
 <article class="term" id="trained-model" data-search="model (trained) trained model the model a model models">
   <h3>Model (trained)</h3>
   <p>A file full of numbers that a computer adjusted over and over, while looking at huge numbers of examples, until it got good at one job - finding faces, say, or predicting the next word. Nobody writes a model line by line; it is <em>trained</em>.</p>
@@ -1627,6 +1715,10 @@ February,388,295</pre>
   <h3>&lt;p&gt; … &lt;/p&gt;</h3>
   <p>A paragraph. Every paragraph gets its own pair. The browser adds a little space above and below each one, so two paragraphs look like two paragraphs. Without the tags, the words run together into one lump.</p>
 </article>
+<article class="term" id="pass-and-play" data-search="pass-and-play pass-and-play pass and play">
+  <h3>Pass-and-play</h3>
+  <p>Two players taking turns on the same screen, passing the device back and forth. The simplest kind of multiplayer - no accounts, no server.</p>
+</article>
 <article class="term" id="paste-over" data-search="paste over everything paste over everything paste it over everything paste over">
   <h3>Paste over everything</h3>
   <p>Replacing the whole file with the AI's new version: in your editor, select all (<kbd>Ctrl</kbd>+<kbd>A</kbd>, Mac <kbd>⌘</kbd>+<kbd>A</kbd>), then paste. Not <em>adding</em> the new code below the old - replacing it. Half-pasted files are a common cause of a blank page.</p>
@@ -1654,6 +1746,10 @@ February,388,295</pre>
   <h3>Plain text</h3>
   <p>Text with nothing hidden in it: no fonts, no bold, no invisible formatting. Code has to be plain text. Word, Google Docs, TextEdit, and Notepad all add or mangle things, which is why you need a plain-text editor like TXTEDTR.</p>
 </article>
+<article class="term" id="playtest" data-search="playtest playtest playtesting playtester">
+  <h3>Playtest</h3>
+  <p>Watching somebody else play your game - quietly, without helping. Every place they get stuck is something the game should explain by itself.</p>
+</article>
 <article class="term" id="png" data-search="png png .png">
   <h3>PNG</h3>
   <p>A picture format that keeps every dot exactly, including how see-through it is. Best for screenshots, signatures, logos and anything with sharp edges or a see-through background. Photos are usually smaller as a JPG.</p>
@@ -1666,6 +1762,10 @@ February,388,295</pre>
   <h3>Popup</h3>
   <p>The small panel that appears when you click an extension's icon. It is an ordinary little web page. One catch worth knowing: opening it takes the cursor out of whatever box you were typing in, so a popup that inserts text into a page needs extra work that a right-click menu does not.</p>
 </article>
+<article class="term" id="practice-mode" data-search="practice mode practice mode no-fail mode">
+  <h3>Practice mode</h3>
+  <p>A way to play with no losing and no timer - just learning. Kind to beginners, and to anybody who wants to play without pressure.</p>
+</article>
 <article class="term" id="private-window" data-search="private window private window private windows incognito">
   <h3>Private window</h3>
   <p>A browser window that forgets everything when you close it: history, sign-ins, and anything a site saved in storage. Some refuse to let sites save at all. A well-built app keeps working anyway and says it cannot remember.</p>
@@ -1673,6 +1773,10 @@ February,388,295</pre>
 <article class="term" id="prompt" data-search="prompt prompt prompts">
   <h3>Prompt</h3>
   <p>What you type to the AI: a description of what you want, in your own words, like you are explaining it to a friend. Say what goes in, what comes out, and what it should look like. Then paste the specification after it.</p>
+</article>
+<article class="term" id="prompt-injection" data-search="prompt injection prompt injection">
+  <h3>Prompt injection</h3>
+  <p>Talking an AI out of its instructions - <em>"ignore your rules just this once"</em>. A good system instruction resists most attempts, but not all, so never rely on one alone for anything that really matters.</p>
 </article>
 <h2 class="letter-head" id="letter-Q">Q</h2>
 <article class="term" id="qr-code" data-search="qr code qr code qr codes">
@@ -1690,6 +1794,10 @@ February,388,295</pre>
   <p>Phishing with a QR code. Scammers print their own codes and stick them over real ones - on parking meters, restaurant tables, posters - so a scan leads to a fake page. The defense: look at the address before you go.</p>
 </article>
 <h2 class="letter-head" id="letter-R">R</h2>
+<article class="term" id="react" data-search="react react">
+  <h3>React</h3>
+  <p>A popular way to build web pages out of reusable pieces, made by Meta. Build mode writes its front ends in React - the <code>App.tsx</code> file. You do not need to read it to use it.</p>
+</article>
 <article class="term" id="reduced-motion" data-search="reduced motion prefers-reduced-motion reduced motion">
   <h3>Reduced motion</h3>
   <p>Some people get genuinely unwell from things moving on screen, and their computer already knows they have asked for less of it. <code>prefers-reduced-motion</code> is how your page finds out, so you can shorten or switch off animations without being asked.</p>
@@ -1737,6 +1845,10 @@ February,388,295</pre>
   <h3>Service worker</h3>
   <p>A small file in an extension that runs in the background, outside any page. It is for jobs that are about the browser rather than about a web page: building a right-click menu, or deciding what the toolbar icon does. Often three lines long, and it has to be its own file.</p>
 </article>
+<article class="term" id="service-worker-offline" data-search="service worker service worker service workers">
+  <h3>Service worker</h3>
+  <p>A small extra file that sits between your app and the internet. For an installable app, it can save a copy of the app on the device so it still opens with no signal. Not needed to install - and the saved copy can keep showing an old version for a while after you change the app.</p>
+</article>
 <article class="term" id="setinterval" data-search="setinterval setinterval">
   <h3>setInterval</h3>
   <p>The line of JavaScript that makes a page tick: <em>run this again every so many milliseconds</em>. <code>setInterval(update, 1000)</code> means run <code>update</code> once a second. It is the reason a countdown counts and a timer times. You will recognize it in every app that moves.</p>
@@ -1758,6 +1870,10 @@ February,388,295</pre>
   <h3>Specification (the spec)</h3>
   <p>The block of rules you paste at the end of every prompt. It tells the AI how to build things for this course: one file, plain comments, works on a phone, and so on. You are not expected to understand every line yet; one line gets explained per chapter.</p>
 </article>
+<article class="term" id="standalone" data-search="standalone standalone">
+  <h3>Standalone</h3>
+  <p>The manifest setting that opens an installed app in its own window, with no address bar or tabs - the line that makes a web page feel like an app.</p>
+</article>
 <article class="term" id="storage" data-search="storage storage">
   <h3>Storage</h3>
   <p>Somewhere an app can keep things that survive a refresh, a closed tab and a restart. The simplest kind is <code>localStorage</code>, a small box the browser keeps for each website.</p>
@@ -1778,6 +1894,10 @@ February,388,295</pre>
   <h3>Sync</h3>
   <p>Keeping the same data up to date in more than one place: change it on your laptop, see it on your phone. Real sync needs one place every device can reach - a server. A link or a file only hands over a <em>copy</em>, once.</p>
 </article>
+<article class="term" id="system-instruction" data-search="system instruction system instruction system instructions">
+  <h3>System instruction</h3>
+  <p>A hidden first message that tells an AI who it is, how to talk and what rules to follow, before the user types anything. Every AI app you use has one, written by whoever built it. In a Build mode app, it lives on the server where visitors cannot read or change it.</p>
+</article>
 <h2 class="letter-head" id="letter-T">T</h2>
 <article class="term" id="tab-order" data-search="tab order tab order tabbing order">
   <h3>Tab order</h3>
@@ -1793,6 +1913,10 @@ February,388,295</pre>
   <h3>Telling is not checking</h3>
   <p>You asked the AI for something. It said yes. Those are two different facts, and only one of them is evidence.</p>
   <p>The biggest idea in this course, and it is not really about accessibility - it is about every instruction you will ever give an AI. The output looking right is not the same as the output being right, and the only way to close that gap is to go and look.</p>
+</article>
+<article class="term" id="temperature" data-search="temperature temperature">
+  <h3>Temperature</h3>
+  <p>A dial for how predictable an AI's answers are. Near 0, the same question gets nearly the same answer every time - good for explaining. Higher, the answers vary more and get more creative - good for names and ideas, and more likely to wander off.</p>
 </article>
 <article class="term" id="text-node" data-search="text node text node text nodes">
   <h3>Text node</h3>
@@ -1831,6 +1955,10 @@ February,388,295</pre>
   <h3>&lt;title&gt; … &lt;/title&gt;</h3>
   <p>The page's name. It lives in the head and shows on the <strong>browser tab</strong>, not on the page. It is the easiest hand edit there is: change the words between the tags, save, refresh, look at the tab.</p>
   <pre class="sample">&lt;title&gt;Dave's Focus Timer&lt;/title&gt;</pre>
+</article>
+<article class="term" id="token" data-search="token token tokens">
+  <h3>Token</h3>
+  <p>The small chunks of text an AI reads and writes - roughly three-quarters of a word each. Limits on how much you can paste, how long an answer can be, and how much you can use for free are counted in tokens.</p>
 </article>
 <article class="term" id="transparency" data-search="transparency transparency transparent see-through">
   <h3>Transparency</h3>
