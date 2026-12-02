@@ -1,10 +1,10 @@
 <!--
   Vibe Coding - CSC 145 - Finger Lakes Community College
-  Lab: An App for the Table
-  Chapter: Apps you can install
+  Lab: Your App, on Your Home Screen
+  Chapter: PWAs: apps you can install
 
-  GENERATED FILE - do not edit. Built 2026-11-22 by build/build.py from
-  chapters/12-thanksgiving/01-holiday-app.md. Edit the source, or shared/lab.css and shared/lab.js,
+  GENERATED FILE - do not edit. Built 2026-12-01 by build/build.py from
+  chapters/12-pwas/01-home-screen-app.md. Edit the source, or shared/lab.css and shared/lab.js,
   and rebuild. Anything changed here is overwritten on the next build.
 
   This handout is one HTML file: the page, its styles, and its behavior all
@@ -27,10 +27,10 @@
   <!-- What names this lab. Written by the build from the source's header. -->
   <script>
     const LAB = {
-      title:   "An App for the Table",
-      chapter: "Apps you can install",
-      time:    "About 2 hours, spread out however you like",
-      id:      "vibe-lab-holiday-app"
+      title:   "Your App, on Your Home Screen",
+      chapter: "PWAs: apps you can install",
+      time:    "About 90 minutes, spread out however you like",
+      id:      "vibe-lab-home-screen-app"
     };
   </script>
 
@@ -990,7 +990,7 @@ div.note > :last-child { margin-bottom: 0; }
     <div class="topbar-inner">
       <p class="topbar-title" id="topbar-title"></p>
       <div class="topbar-actions">
-        <a class="btn quiet guide-link" href="https://corydave.github.io/websitetest/mc/csc-145/12-thanksgiving/00-The-Field-Guide-to-Installable-Apps.html#icons" target="_blank" rel="noopener"><span class="guide-label">Two AIs, one app</span><span aria-hidden="true" class="guide-arrow">↗</span><span class="sr-only"> (field guide, opens in a new tab)</span></a>
+        <a class="btn quiet guide-link" href="https://corydave.github.io/websitetest/mc/csc-145/12-pwas/00-The-Field-Guide-to-Installable-Apps.html#icons" target="_blank" rel="noopener"><span class="guide-label">Two AIs, one app</span><span aria-hidden="true" class="guide-arrow">↗</span><span class="sr-only"> (field guide, opens in a new tab)</span></a>
         <button class="btn quiet theme" id="theme-toggle" aria-pressed="false">
           <span aria-hidden="true" id="theme-glyph">&#9790;</span>
           <span id="theme-label">Dark mode</span>
@@ -1004,7 +1004,7 @@ div.note > :last-child { margin-bottom: 0; }
     <header class="lab-head">
       <p class="eyebrow" id="lab-ribbon"></p>
       <h1 id="lab-title"></h1>
-      <p class="lede">Your own app for Thanksgiving, Friendsgiving, or any meal that matters to you - one that remembers, with an icon an AI designed, installed on your phone.</p>
+      <p class="lede">Your own app for something in your life - one that remembers, with an icon an AI designed, installed on your phone.</p>
       <p class="tools-note">These instructions say <strong>TXTEDTR</strong> and a folder called <code>vibe-coding</code>. Those are our conventions, not requirements. If you use Notepad++, VS Code, or a folder with a different name, everything here still works - swap in your names as you read.</p>
     </header>
 
@@ -1046,8 +1046,8 @@ div.note > :last-child { margin-bottom: 0; }
           <button class="btn mark" aria-pressed="false">Mark done</button>
         </div>
         <div class="step-body" id="body-1">
-          <p>A big meal is coming - Thanksgiving, Friendsgiving, or any meal that matters to you. There is a lot to keep track of: who is coming, who is bringing what, which recipe needs the oven when, what you are grateful for this year.</p>
-          <p>Today you build an app for it. <strong>Your idea, your app.</strong> Two things are new:</p>
+          <p>Look at the apps on your phone that you open every week. Most of them do one small job well: a score, a list, a log, a reminder of what you did last time.</p>
+          <p>Today you build one of those for something in <em>your</em> life - a hobby, your home, your job, your family. <strong>Your idea, your app.</strong> Two things are new:</p>
           <ul>
             <li><strong>It installs.</strong> It goes on your phone's home screen with its own icon and opens in its own window, like an app from the store - with no store involved.</li>
             <li><strong>Two AIs build it.</strong> Your usual AI writes the code. An <em>image</em> AI designs the icon.</li>
@@ -1076,12 +1076,13 @@ div.note > :last-child { margin-bottom: 0; }
         <div class="step-body" id="body-2" hidden>
           <p><strong>Pick an idea.</strong> One of these, or your own:</p>
           <ul>
-            <li><strong>Recipe box</strong> - the family recipes, a servings scaler (<em>cooking for 14 now</em>), and a shopping list built from the recipes you pick.</li>
-            <li><strong>Who is bringing what?</strong> - guests and dishes, so nobody brings the third bowl of mashed potatoes.</li>
-            <li><strong>Dinner countdown</strong> - pick when dinner is; it works backward to when each dish goes in the oven.</li>
-            <li><strong>Gratitude jar</strong> - like the example, made yours. Or a jar of <em>table talk</em> questions for the meal.</li>
-            <li><strong>Leftovers log</strong> - what is in which container, and the day to eat it by.</li>
-            <li><strong>Camera fun</strong> - a fall photo frame, or a chef's hat that follows your face, with the face-tracking library from the Googly Eyes app. Save the captions and settings, not the photos - photos are too big for the storage box.</li>
+            <li><strong>Recipe box</strong> - your go-to recipes, a servings scaler (<em>cooking for 8 now</em>), and a shopping list built from the recipes you pick.</li>
+            <li><strong>Game-night scorekeeper</strong> - players, rounds, running totals, and who won last time.</li>
+            <li><strong>Workout or practice log</strong> - what you did, when, and your personal best.</li>
+            <li><strong>Plant care</strong> - each plant, when you last watered it, and which one is thirsty.</li>
+            <li><strong>Car or bike log</strong> - miles, oil changes, and when the next service is due.</li>
+            <li><strong>Gratitude jar</strong> - like the example, made yours. Or a jar of conversation starters.</li>
+            <li><strong>Camera fun</strong> - a photo frame, or a hat that follows your face, with the face-tracking library from the Googly Eyes app. Save the captions and settings, not the photos - photos are too big for the storage box.</li>
           </ul>
           <p><strong>Describe it.</strong> Start a new chat. Make sure your description says:</p>
           <ul>
@@ -1122,7 +1123,7 @@ div.note > :last-child { margin-bottom: 0; }
           <p><strong>The icon is a separate job, for a different AI.</strong> Open an AI that makes pictures - Gemini or ChatGPT both do, on a free account. Change the three parts in [square brackets], then paste this in:</p>
           <div class="prompt">
             <button class="btn copy" data-copy="prompt-2">Copy the icon prompt</button>
-            <pre id="prompt-2">Design an app icon for my app. It is called [your app's name] and it [what it does, in a few words]. Square image, 1:1. One simple, bold symbol in the middle: [your idea - a pie, a jar, a leaf, a place card]. Flat, friendly style in warm autumn colors. Fill the whole square with a solid background color, edge to edge: no transparent areas, no border, no rounded corners. Leave plenty of space around the symbol. No words, letters or numbers. No famous characters or logos. It must still be clear when it is as small as a fingertip on a phone's home screen.</pre>
+            <pre id="prompt-2">Design an app icon for my app. It is called [your app's name] and it [what it does, in a few words]. Square image, 1:1. One simple, bold symbol in the middle: [your idea - a pie, a jar, a leaf, a dumbbell]. Flat, friendly style, in colors that suit the app. Fill the whole square with a solid background color, edge to edge: no transparent areas, no border, no rounded corners. Leave plenty of space around the symbol. No words, letters or numbers. No famous characters or logos. It must still be clear when it is as small as a fingertip on a phone's home screen.</pre>
           </div>
         </div>
       </section>
@@ -1159,7 +1160,7 @@ div.note > :last-child { margin-bottom: 0; }
     └── icon-512.png</pre>
             <figcaption>Four files: your app, the note on the front, and the icon at two sizes. Your folder name will be your own.</figcaption>
           </figure>
-          <p><strong>Names are fine; secrets are not.</strong> A guest list or a recipe stays on your device. But if you add a way to send it in a link, anybody with the link can read it - so nothing private.</p>
+          <p><strong>Names are fine; secrets are not.</strong> A scoreboard or a recipe stays on your device. But if you add a way to send it in a link, anybody with the link can read it - so nothing private.</p>
 
           <h3>Troubleshooting</h3>
           <p>Every lab has a few ways to go sideways. None of them mean you did something wrong - they mean you’re doing the lab. Scan the titles for what you’re seeing and open that one.</p>
@@ -1322,7 +1323,7 @@ div.note > :last-child { margin-bottom: 0; }
           <div class="q">
             <p><strong>Where does your app's data live now, and what happens if you lose your phone?</strong></p>
             <button class="btn quiet reveal" aria-expanded="false" aria-controls="ans-3">Show answer</button>
-            <div class="answer" id="ans-3" hidden>In the browser's box on that one device - nowhere else. Lose the phone, or remove the app on some phones, and it is gone. On an iPhone the installed app even has its own box, separate from Safari's. For a dinner countdown, that is fine. For twenty years of family recipes, it is not - which is why <em>Export and import</em> is in Grow it.</div>
+            <div class="answer" id="ans-3" hidden>In the browser's box on that one device - nowhere else. Lose the phone, or remove the app on some phones, and it is gone. On an iPhone the installed app even has its own box, separate from Safari's. For tonight's scoreboard, that is fine. For years of family recipes or workout records, it is not - which is why <em>Export and import</em> is in Grow it.</div>
           </div>
           <div class="q">
             <p><strong>Look in Application, then Local storage, on your <code>github.io</code> address. Whose saved data is in there?</strong></p>
@@ -1342,8 +1343,8 @@ div.note > :last-child { margin-bottom: 0; }
           <button class="btn mark" aria-pressed="false">Mark done</button>
         </div>
         <div class="step-body" id="body-5" hidden>
-          <p>Make it fit your actual meal. Open <code>index.html</code> in TXTEDTR, find the starting items in the list at the top of the script - recipes, guests, questions, dishes - and change them to your own. Save, put it online again, and reopen the installed app.</p>
-          <p>Then give it a way to reach the people at the table:</p>
+          <p>Make it fit your actual life. Open <code>index.html</code> in TXTEDTR, find the starting items in the list at the top of the script - recipes, players, plants, exercises - and change them to your own. Save, put it online again, and reopen the installed app.</p>
+          <p>Then give it a way to reach other people:</p>
           <div class="prompt">
             <button class="btn copy" data-copy="prompt-3">Copy prompt</button>
             <pre id="prompt-3">Add a Share button that uses the phone's own share menu to send what is on the screen as plain text, by message or email. If the browser cannot share, copy the text instead and say so. Keep everything else exactly the same.</pre>
@@ -1363,9 +1364,9 @@ div.note > :last-child { margin-bottom: 0; }
         <div class="step-body" id="body-6" hidden>
           <ul>
             <li><strong>Works with no signal.</strong> Ask for <em>"a service worker that lets the app open with no internet connection, and shows a small message with a Reload button when a new version is ready."</em> Section 6 of the field guide explains the catch.</li>
-            <li><strong>Export and import.</strong> Your storage chapter skill: <em>"an Export button that saves everything as a file, and an Import button that checks it before loading it."</em> Now the family recipes can survive a new phone.</li>
-            <li><strong>Send it to the table.</strong> Put the list in a link and show it as a QR code, like the packing list - so the whole family gets the guest list at once.</li>
-            <li><strong>A camera twist.</strong> A fall frame for photos at the table, or leaves that drift down over the camera picture. Ask for camera permission only when a button is pressed, and remember the photos stay on the phone.</li>
+            <li><strong>Export and import.</strong> Your storage chapter skill: <em>"an Export button that saves everything as a file, and an Import button that checks it before loading it."</em> Now your records can survive a new phone.</li>
+            <li><strong>Hand it over.</strong> Put the list in a link and show it as a QR code, like the packing list - a friend gets the recipe, or the scores, in one scan.</li>
+            <li><strong>A camera twist.</strong> A photo frame, or stickers that drift down over the camera picture. Ask for camera permission only when a button is pressed, and remember the photos stay on the phone.</li>
           </ul>
         </div>
       </section>
@@ -1382,7 +1383,7 @@ div.note > :last-child { margin-bottom: 0; }
         <div class="step-body" id="body-7" hidden>
           <ul>
             <li>Your app is in its own folder in <code>vibe-coding</code>, online, on your hub page, and on your home screen.</li>
-            <li><strong>Use it at the meal.</strong> Write down what you wished it did - that is your next version.</li>
+            <li><strong>Use it for real</strong> for a few days. Write down what you wished it did - that is your next version.</li>
             <li><strong>Fill in the lab report below.</strong></li>
           </ul>
         </div>
