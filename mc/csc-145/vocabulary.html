@@ -3,7 +3,7 @@
   Reading: Vocabulary
   Chapter: Vibe Coding
 
-  GENERATED FILE - do not edit. Built 2026-11-23 by build/build.py from
+  GENERATED FILE - do not edit. Built 2026-12-01 by build/build.py from
   chapters/shared/vocabulary.html. Edit the source, or shared/lab.css and shared/lab.js,
   and rebuild. Anything changed here is overwritten on the next build.
 
@@ -1144,7 +1144,7 @@ div.note > :last-child { margin-bottom: 0; }
 <div class="vocab-search">
   <label for="vocab-filter">Find a term</label>
   <input type="search" id="vocab-filter" placeholder="Type to filter…" autocomplete="off">
-  <span class="vocab-count" id="vocab-count" aria-live="polite">194 terms</span>
+  <span class="vocab-count" id="vocab-count" aria-live="polite">200 terms</span>
 </div>
 <nav class="letters" aria-label="Jump to a letter"><a href="#letter-%">%</a> <a href="#letter-<"><</a> <a href="#letter-A">A</a> <a href="#letter-B">B</a> <a href="#letter-C">C</a> <a href="#letter-D">D</a> <a href="#letter-E">E</a> <a href="#letter-F">F</a> <a href="#letter-G">G</a> <a href="#letter-H">H</a> <a href="#letter-I">I</a> <a href="#letter-J">J</a> <a href="#letter-K">K</a> <a href="#letter-L">L</a> <a href="#letter-M">M</a> <a href="#letter-N">N</a> <a href="#letter-O">O</a> <a href="#letter-P">P</a> <a href="#letter-Q">Q</a> <a href="#letter-R">R</a> <a href="#letter-S">S</a> <a href="#letter-T">T</a> <a href="#letter-U">U</a> <a href="#letter-V">V</a> <a href="#letter-W">W</a></nav>
 
@@ -1181,6 +1181,10 @@ div.note > :last-child { margin-bottom: 0; }
 <article class="term" id="device-pixel-ratio" data-search="devicepixelratio devicepixelratio">
   <h3><code>devicePixelRatio</code></h3>
   <p>How many real screen dots fit in each dot you see. On most phones and newer laptops it is 2 or 3. A canvas that ignores it looks blurry, because it is being stretched.</p>
+</article>
+<article class="term" id="fetch" data-search="fetch fetch fetch()">
+  <h3><code>fetch</code></h3>
+  <p>The JavaScript word for "ask this web address and give me the answer". When you see <code>fetch(</code> in your app, that is the line where it asks an API. The answer arrives a moment later, so the code around it waits.</p>
 </article>
 <article class="term" id="fieldset" data-search="&lt;fieldset&gt; and &lt;legend&gt; fieldset legend">
   <h3><code>&lt;fieldset&gt;</code> and <code>&lt;legend&gt;</code></h3>
@@ -1276,6 +1280,10 @@ div.note > :last-child { margin-bottom: 0; }
 <article class="term" id="animation-loop" data-search="animation loop animation loop">
   <h3>Animation loop</h3>
   <p>How anything moves on a screen: about sixty times a second, work out how much time has passed, move everything a little, check what touched what, wipe the canvas, and paint it all again. In a game it is called the game loop.</p>
+</article>
+<article class="term" id="api" data-search="api api apis">
+  <h3>API</h3>
+  <p>A menu a service publishes for other programs: send a question in an agreed shape, get an answer back, usually as JSON. A library runs inside your page; an API runs on somebody else's computer and sends back only the result.</p>
 </article>
 <article class="term" id="api-key" data-search="api key api key api keys">
   <h3>API key</h3>
@@ -1423,6 +1431,10 @@ Canandaigua, NY 14424</pre>
   <h3>Core loop</h3>
   <p>The thing a player does again and again. Say it in one sentence and you understand the game: <em>guess a word, read the colors, guess better.</em> If the core loop is not fun, nothing added on top will save it - so build it first and play it.</p>
 </article>
+<article class="term" id="cors" data-search="cors cors">
+  <h3>CORS</h3>
+  <p>The rule that lets a service decide whether web pages on other sites may read its answers. A red Console line mentioning CORS usually means the service has said no to browsers - pick a different API - or the app is asking the wrong address.</p>
+</article>
 <article class="term" id="css" data-search="css css">
   <h3>CSS</h3>
   <p>The language that says what a page <em>looks like</em>: colors, sizes, fonts, spacing. It lives inside the <code>&lt;style&gt;</code> tag. In this course the AI writes almost all of it; you will learn to find the one line you want to change.</p>
@@ -1475,6 +1487,10 @@ February,388,295</pre>
 <article class="term" id="empty-state" data-search="empty state empty state empty states">
   <h3>Empty state</h3>
   <p>What an app shows when there is nothing to show yet - an empty list, a missing name. A friendly message like <em>Add at least two options first</em> makes an app feel finished; a blank screen makes it feel broken. The AI often forgets it unless you ask.</p>
+</article>
+<article class="term" id="endpoint" data-search="endpoint endpoint endpoints">
+  <h3>Endpoint</h3>
+  <p>One question an API answers, with its own web address - the part before the <code>?</code>. Open-Meteo has a place-search endpoint and a forecast endpoint. The details go after the <code>?</code>, as a query string.</p>
 </article>
 <article class="term" id="exif" data-search="exif exif">
   <h3>EXIF</h3>
@@ -1701,6 +1717,10 @@ February,388,295</pre>
   <p>Tags inside tags, like boxes inside boxes. A paragraph sits inside the body; a bit of bold sits inside the paragraph. The rule: whatever you open last, you close first.</p>
   <pre class="sample">&lt;p&gt;Some &lt;strong&gt;bold&lt;/strong&gt; words&lt;/p&gt;</pre>
 </article>
+<article class="term" id="network-tab" data-search="network tab network tab">
+  <h3>Network tab</h3>
+  <p>The part of the Developer Tools that lists every request a page makes. Click one to see exactly what was sent and what came back - the first place to look when an API app misbehaves.</p>
+</article>
 <h2 class="letter-head" id="letter-O">O</h2>
 <article class="term" id="official-source" data-search="official source official source official line">
   <h3>Official source</h3>
@@ -1794,6 +1814,10 @@ February,388,295</pre>
   <p>Phishing with a QR code. Scammers print their own codes and stick them over real ones - on parking meters, restaurant tables, posters - so a scan leads to a fake page. The defense: look at the address before you go.</p>
 </article>
 <h2 class="letter-head" id="letter-R">R</h2>
+<article class="term" id="rate-limit" data-search="rate limit rate limit rate limits too many requests">
+  <h3>Rate limit</h3>
+  <p>How a free API stays fair: ask too often and it stops answering for a while. Ask when a person presses a button, never on every keystroke or on a timer.</p>
+</article>
 <article class="term" id="react" data-search="react react">
   <h3>React</h3>
   <p>A popular way to build web pages out of reusable pieces, made by Meta. Build mode writes its front ends in React - the <code>App.tsx</code> file. You do not need to read it to use it.</p>
