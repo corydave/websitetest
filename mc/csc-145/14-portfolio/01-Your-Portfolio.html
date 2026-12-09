@@ -1,10 +1,10 @@
 <!--
   Vibe Coding - CSC 145 - Finger Lakes Community College
-  Lab: Everything You Made
+  Lab: Your Portfolio
   Chapter: Your portfolio
 
   GENERATED FILE - do not edit. Built 2026-12-09 by build/build.py from
-  chapters/14-portfolio/01-everything-you-made.md. Edit the source, or shared/lab.css and shared/lab.js,
+  chapters/14-portfolio/01-your-portfolio.md. Edit the source, or shared/lab.css and shared/lab.js,
   and rebuild. Anything changed here is overwritten on the next build.
 
   This handout is one HTML file: the page, its styles, and its behavior all
@@ -27,10 +27,10 @@
   <!-- What names this lab. Written by the build from the source's header. -->
   <script>
     const LAB = {
-      title:   "Everything You Made",
+      title:   "Your Portfolio",
       chapter: "Your portfolio",
-      time:    "About 45 minutes",
-      id:      "vibe-lab-everything-you-made"
+      time:    "About 4 to 5 hours, over two weeks",
+      id:      "vibe-lab-your-portfolio"
     };
   </script>
 
@@ -990,7 +990,7 @@ div.note > :last-child { margin-bottom: 0; }
     <div class="topbar-inner">
       <p class="topbar-title" id="topbar-title"></p>
       <div class="topbar-actions">
-        <a class="btn quiet guide-link" href="https://corydave.github.io/websitetest/mc/csc-145/14-portfolio/00-The-Field-Guide-to-Your-Portfolio.html#choose" target="_blank" rel="noopener"><span class="guide-label">Choosing what to show</span><span aria-hidden="true" class="guide-arrow">↗</span><span class="sr-only"> (field guide, opens in a new tab)</span></a>
+        <a class="btn quiet guide-link" href="https://corydave.github.io/websitetest/mc/csc-145/14-portfolio/00-The-Field-Guide-to-Your-Portfolio.html#story" target="_blank" rel="noopener"><span class="guide-label">The story of an app</span><span aria-hidden="true" class="guide-arrow">↗</span><span class="sr-only"> (field guide, opens in a new tab)</span></a>
         <button class="btn quiet theme" id="theme-toggle" aria-pressed="false">
           <span aria-hidden="true" id="theme-glyph">&#9790;</span>
           <span id="theme-label">Dark mode</span>
@@ -1004,7 +1004,7 @@ div.note > :last-child { margin-bottom: 0; }
     <header class="lab-head">
       <p class="eyebrow" id="lab-ribbon"></p>
       <h1 id="lab-title"></h1>
-      <p class="lede">Take stock of a whole semester of apps, choose the three to five you will feature, and take a screenshot of each one.</p>
+      <p class="lede">Rebuild the front page of your site into a portfolio - your best apps, the story of each one, and what you learned - in your own words.</p>
       <p class="tools-note">These instructions say <strong>TXTEDTR</strong> and a folder called <code>vibe-coding</code>. Those are our conventions, not requirements. If you use Notepad++, VS Code, or a folder with a different name, everything here still works - swap in your names as you read.</p>
     </header>
 
@@ -1046,11 +1046,17 @@ div.note > :last-child { margin-bottom: 0; }
           <button class="btn mark" aria-pressed="false">Mark done</button>
         </div>
         <div class="step-body" id="body-1">
-          <p>Open your <code>vibe-coding</code> folder and scroll. A QR code generator from the first week. A page of pictures. A Magic 8-Ball, an accessible word game, a 3D world, a browser extension, a photo booth, a quiz that remembers, a game, an app on your home screen, live weather. And over in AI Studio, an AI that looks in your fridge.</p>
-          <p>That is a lot more than you had when you built your hub page.</p>
-          <p>Over the next two weeks you rebuild the front page of your site into a <strong>portfolio</strong>: a few featured apps with their stories, what you learned, and everything else in a list. This first lab is the gathering: find everything, choose what to feature, and take the pictures.</p>
-          <p>Look at the example portfolio first, so you know what you are gathering for.</p>
-          <p><strong>Definition of Done:</strong> You have a list of every app you built, three to five chosen to feature with a reason for each, a screenshot of each featured app in an images folder at the top of your vibe-coding folder, and a notes file that stays on your computer.</p>
+          <p>Your site's front door is still the hub page from the publishing chapter: your name and a list of links. Back then, that lab made you a promise: <em>in the last week of this course you will do it properly, across a whole semester of projects.</em> This is that lab.</p>
+          <p>You rebuild the same <code>index.html</code>, in the same place - so your site address does not change - into a <strong>portfolio</strong>:</p>
+          <ul>
+            <li><strong>Three to five featured apps</strong>, each with a screenshot and a short story: the problem it solves, how you asked for it, what broke, and what you changed.</li>
+            <li><strong>What I learned</strong> - your reflection on the whole semester.</li>
+            <li><strong>Everything else</strong> - every other app, so nothing is lost.</li>
+          </ul>
+          <p>Open the example portfolio first, so you know the shape you are aiming for.</p>
+          <p><strong>The words are yours.</strong> All semester the AI wrote your code. This time it interviews you, one question at a time, and <em>you</em> write the stories and the reflection. Section 6 of the field guide explains why.</p>
+          <p><strong>One assignment, five parts.</strong> It takes a few hours, so spread it out. A suggested pace: <strong>Parts 1 to 3 in the first week, Parts 4 and 5 in the second.</strong></p>
+          <p><strong>Definition of Done:</strong> Your site address shows your new portfolio - three to five featured apps, each with a screenshot, alt text and its four-part story, your reflection under at least four headings, a line on how the apps were built, and a list of your other apps - all in your own words, and it passes every check on your checklist, including one other person looking at it.</p>
           <a class="demo-card" href="https://corydave.github.io/vibe-coding/portfolio-example/" target="_blank" rel="noopener">
             <span class="demo-row">
               <span><span class="demo-label">See Example</span><span class="demo-title">Open the instructor’s version in a new tab</span></span>
@@ -1070,32 +1076,100 @@ div.note > :last-child { margin-bottom: 0; }
           <button class="btn mark" aria-pressed="false">Mark done</button>
         </div>
         <div class="step-body" id="body-2" hidden>
-          <p>No app to build today. You need two things open:</p>
-          <ol>
-            <li><strong>Your <code>vibe-coding</code> folder</strong> on your computer, and your repository on <code>github.com</code>.</li>
-            <li><strong>A new notes file.</strong> Open TXTEDTR and save an empty file called <code>portfolio-notes.txt</code> on your <strong>Desktop</strong> - <em>not</em> inside <code>vibe-coding</code>. Everything in <code>vibe-coding</code> can end up public; your notes are just for you. You will add to this file in every lab this chapter.</li>
-          </ol>
-          <p><strong>Copy this into your notes file</strong> as a starting point:</p>
+          <p><strong>Start a notes file.</strong> Open TXTEDTR and save a new file called <code>portfolio-notes.txt</code> on your <strong>Desktop</strong> - <em>not</em> inside <code>vibe-coding</code>. Everything in <code>vibe-coding</code> can end up public; your notes are just for you. Copy this into it:</p>
           <div class="prompt">
             <button class="btn copy" data-copy="prompt-1">Copy the notes template</button>
             <pre id="prompt-1">PORTFOLIO NOTES - just for me, not for uploading
 
 EVERY APP I BUILT
-(folder name - what it does - one word: love it / fine / practice)
+(folder name - what it does - love it / fine / practice)
 
 
-MY FEATURED APPS (3 to 5, best first)
+MY FEATURED APPS (3 to 5, best first, with one reason each)
 1.
 2.
 3.
 
-WHY THESE?
+SCREENSHOTS (file name - alt text)
 
 
-SCREENSHOTS TAKEN (file name - alt text)
+THINGS THAT BROKE (any app, any chapter)
 
 
-THINGS THAT BROKE (any app, any chapter - for my stories and reflection)</pre>
+STORIES (four parts for each featured app)
+
+
+WHAT I LEARNED
+
+
+CHECKLIST
+[ ] Every link clicked, on the github.io address
+[ ] Every picture shows up, and has alt text that says what it shows
+[ ] Phone: nothing runs off the side, links work with a thumb
+[ ] Keyboard: tabbed through the whole page, always saw where I was
+[ ] Accessibility check run, and anything it found fixed or explained
+[ ] Privacy: no email, phone, address or birthday; no other people's names or faces; this notes file NOT in the repository
+[ ] First screen: a stranger could say what I build in five seconds
+[ ] Read aloud: every word is mine and true
+[ ] One other person has looked at it</pre>
+          </div>
+          <p><strong>The three prompts you will use</strong>, in order:</p>
+          <p><strong>For Part 2</strong>, the story interview - one new chat for each featured app. Change the part in [square brackets] first:</p>
+          <div class="prompt">
+            <button class="btn copy" data-copy="prompt-2">Copy the story interview</button>
+            <pre id="prompt-2">I built a small web app with an AI assistant, and I am writing about it for my portfolio. The app is [the app's name, and one sentence about what it does].
+
+Ask me questions - one at a time - until you have enough information to help me write four short parts: the problem it solves, how I asked for it, what broke, and what I changed. Wait for my answer before asking the next question. Ask about real moments, and ask a follow-up question whenever my answer is vague or general.
+
+Do not write anything until I say "draft it". Then write each of the four parts in two or three plain sentences, using my own words wherever you can. Do not add anything I did not tell you.</pre>
+          </div>
+          <p><strong>For Part 3</strong>, the reflection interview:</p>
+          <div class="prompt">
+            <button class="btn copy" data-copy="prompt-3">Copy the reflection interview</button>
+            <pre id="prompt-3">I am finishing a course where I built web apps with AI assistants. I am writing a reflection for my portfolio website, in my own words.
+
+Ask me questions - one at a time - until you have enough information to help me write about: where I started, a moment something broke and what I did, what changed in how I ask an AI for things, what I check now that I did not before, what I would tell a new student, how my view of AI has changed, and what I want to build next. Wait for my answer before asking the next question. Whenever my answer is general, ask me for a specific moment or example.
+
+Do not write anything until I say "draft it". Then give me a short paragraph for each heading, using my own words wherever you can. Do not add anything I did not tell you, and do not make it sound grander than I said it.</pre>
+          </div>
+          <p><strong>For Part 4</strong>, the portfolio prompt - the interview prompt from your first hub page, grown up:</p>
+          <div class="prompt">
+            <button class="btn copy" data-copy="prompt-4">Copy the portfolio prompt</button>
+            <pre id="prompt-4">Ask me questions - one at a time - until you have enough information to rebuild the front page of my website as a portfolio. Ask only one thing at a time, and wait for my answer before moving on. I will paste my current front page when you ask for it.
+
+The page replaces my current index.html, at the top of my site. It has:
+- my name or alias, and a short introduction in my words
+- three to five featured apps, best first. For each: its screenshot from my images folder with my alt text, one line on what it does, a few "built with" tags, my four-part story (the problem, how I asked for it, what broke, what I changed), and a link to open it
+- a "What I learned" section with my reflection, under my headings
+- one short line on how the apps were built with AI
+- an "Everything else I built" list of my other apps, each with a link and a few words
+
+Use my words exactly as I give them - fix only spelling. Do not invent any app, story, tag or reflection. Links go to my folder names exactly as I type them, with no slash at the start. No email address, phone number or location anywhere.
+
+Before you build anything, stop and tell me:
+  - what you understood
+  - the exact list of links and image files you are about to use
+Then wait for me to say I am ready.
+
+When I say go, build it to this specification:</pre>
+          </div>
+          <p>Paste the specification straight after the portfolio prompt, in the same message:</p>
+          <div class="prompt">
+            <button class="btn copy" data-copy="spec-block">Copy specification</button>
+            <pre id="spec-block">Build it to this specification:
+
+# SPECIFICATIONS
+
+* Everything in one single HTML file - HTML, CSS, and JavaScript together
+* No build tools - no React, Vue, or anything requiring npm
+* Libraries are welcome - load each one from its official source or a major CDN (cdnjs or jsDelivr), pinned to an exact version number, and list every library in a comment at the top of the file: its name, version, where it comes from, and what it does
+* Use vanilla JavaScript only
+* Fully responsive - works on phone, tablet, and desktop
+* Fully accessible - semantic HTML, ARIA labels, keyboard navigation
+* No data sent to any server - everything runs in the browser only
+* Versioning in comments (e.g., // v1.0 - initial build)
+* Very descriptive JavaScript comments explaining each code block in plain language
+* If the app has teacher-editable content (words, questions, names, data), store it in a clearly labeled array or object at the very top of the JavaScript - not scattered through the code - so it is easy to find and update without touching anything else</pre>
           </div>
         </div>
       </section>
@@ -1110,31 +1184,51 @@ THINGS THAT BROKE (any app, any chapter - for my stories and reflection)</pre>
           <button class="btn mark" aria-pressed="false">Mark done</button>
         </div>
         <div class="step-body" id="body-3" hidden>
+          <p><strong>Part 1 - Gather.</strong> <em>(Field guide sections 2 and 5.)</em></p>
           <ol>
-            <li><strong>List every app.</strong> Go through your <code>vibe-coding</code> folder one folder at a time. Write each folder name in your notes with a few words on what it does. Open any you have forgotten - and check it still works. Add your AI Studio apps too, with their shared or published address: they count.</li>
-            <li><strong>Rate each one</strong>: <em>love it</em>, <em>fine</em>, or <em>practice</em>.</li>
-            <li><strong>Choose three to five to feature.</strong> Put your best one first. Aim for variety - an app that remembers, one with a camera or a library, a game, one with live data. Make sure at least one has a good <em>what broke</em> story. Section 2 of the field guide has more.</li>
-            <li><strong>Write one sentence for each</strong>: why this one?</li>
-            <li><strong>Make an <code>images</code> folder</strong> at the top of your <code>vibe-coding</code> folder, beside <code>index.html</code>.</li>
-            <li><strong>Take a screenshot of each featured app, in use</strong> - with real content in it, not an empty screen. Crop it to just the app. Name it after the app's folder, like <code>weather.png</code>, and save it in <code>images</code>.</li>
-            <li><strong>Look at every screenshot</strong> for anything private: real names, your email, a list you would not post. Take it again with made-up content if you need to.</li>
-            <li><strong>Write alt text</strong> for each one in your notes: what the picture shows, in one sentence.</li>
-            <li><strong>Start the "things that broke" list.</strong> Look back through your lab reports and anything you wrote down in Keep it. Write down every moment you remember something going wrong - you will need these.</li>
+            <li><strong>List every app</strong> in your notes, one folder at a time, with a few words on what it does. Open any you have forgotten and check it still works. Add your AI Studio apps too, with their shared or published address.</li>
+            <li><strong>Choose three to five to feature</strong>, best first, with one reason each. Aim for variety - an app that remembers, one with a camera or a library, a game, one with live data - and at least one with a good <em>what broke</em> story.</li>
+            <li><strong>Take a screenshot of each featured app, in use</strong>, cropped to just the app. Name it after the app's folder, like <code>weather.png</code>, and save it in a new folder called <code>images</code> at the top of your <code>vibe-coding</code> folder.</li>
+            <li><strong>Look at every screenshot</strong> for anything private - real names, your email, a list you would not post. Then write its alt text in your notes: what the picture shows, in one sentence.</li>
+            <li><strong>Start your "things that broke" list</strong> from your lab reports and anything you wrote down in Keep it this semester.</li>
+          </ol>
+          <p><strong>Part 2 - The stories.</strong> <em>(Field guide section 3.)</em></p>
+          <ol>
+            <li>For each featured app, start a <strong>new chat</strong>, paste the story interview, and answer - short and honest is fine. Type <strong>draft it</strong> when you have said enough.</li>
+            <li><strong>Copy the four parts into your notes</strong>, then <strong>make them yours</strong>: rewrite anything you would not say, and cut anything you did not tell it.</li>
+            <li><strong>Read each story out loud</strong>, and check the facts. The AI was not there; you were.</li>
+          </ol>
+          <p><strong>Part 3 - What I learned.</strong> <em>(Field guide section 4.)</em></p>
+          <ol>
+            <li>Paste the reflection interview into a new chat. Answer with <strong>specific moments</strong> - the error, the app, the week. Type <strong>draft it</strong> when you are done.</li>
+            <li><strong>Keep at least four headings</strong> - the ones you have something real to say about. Rename any you like.</li>
+            <li><strong>Rewrite every paragraph in your own voice</strong>, make sure each one has a real moment in it, and read the whole thing out loud.</li>
+          </ol>
+          <p><strong>Part 4 - A new front door.</strong> <em>(Field guide section 1.)</em></p>
+          <ol>
+            <li>Start a new chat and paste the portfolio prompt with the specification. Have your notes, your folder names, your screenshot names, and your current <code>index.html</code> (copied from GitHub) ready. <strong>Paste your stories and reflection from your notes</strong> - do not retype them.</li>
+            <li>When it lists the links and images it will use, <strong>check every one</strong> against your real names, letter by letter, before you say go.</li>
+            <li><strong>Save it as <code>index.html</code></strong> in your <code>vibe-coding</code> folder, replacing the old one, and open it in Chrome. <strong>Read every word</strong> - if anything was reworded, paste your own words back in.</li>
+            <li><strong>Upload the <code>images</code> folder first</strong>: on <code>github.com</code>, <strong>Add file</strong>, then <strong>Upload files</strong>, and drag the folder in.</li>
+            <li><strong>Then the page</strong>: click <code>index.html</code> in your repository, click the <strong>pencil</strong>, select everything, paste your new page over it, and commit. Your old hub is not lost - it is in the file's history.</li>
+          </ol>
+          <p><strong>Part 5 - Check it, then share it.</strong> <em>(Field guide section 7.)</em></p>
+          <ol>
+            <li>Open your portfolio at its <strong><code>github.io</code> address</strong> and work down the checklist in your notes, ticking each line. Fix anything that fails.</li>
+            <li><strong>Show one person</strong> your page for one minute. Close it, and ask what they remember. Whatever they missed, think about moving it higher.</li>
           </ol>
           <figure class="tree">
-            <pre role="img" aria-label="Folder diagram. The vibe-coding folder contains index.html, 404.html, a new images folder holding three screenshots named after apps, and the app folders. A separate portfolio-notes.txt file sits on the Desktop, outside vibe-coding.">Desktop/
-├── portfolio-notes.txt    <span class="here">← just for you</span>
+            <pre role="img" aria-label="Folder diagram. On the Desktop, portfolio-notes.txt sits outside the vibe-coding folder. Inside vibe-coding are index.html, rebuilt in this lab, 404.html, a new images folder holding screenshots named after apps, and the app folders.">Desktop/
+├── portfolio-notes.txt    <span class="here">← just for you, never uploaded</span>
 └── vibe-coding/
-    ├── index.html
+    ├── index.html         <span class="here">← rebuilt in Part 4</span>
     ├── 404.html
-    ├── images/            <span class="here">← this lab</span>
+    ├── images/            <span class="here">← from Part 1</span>
     │   ├── weather.png
-    │   ├── habits.png
-    │   └── four-in-a-row.png
+    │   └── ...
     ├── weather/
-    ├── habits/
     └── ...</pre>
-            <figcaption>The screenshots go in your site. The notes do not.</figcaption>
+            <figcaption>Same file, same place, same address. The screenshots go in your site; the notes do not.</figcaption>
           </figure>
 
           <h3>Troubleshooting</h3>
@@ -1166,27 +1260,51 @@ THINGS THAT BROKE (any app, any chapter - for my stories and reflection)</pre>
           <h4 class="group">This lab</h4>
 
           <details class="flag">
-            <summary><strong>I cannot find some of my apps.</strong></summary>
+            <summary><strong>The AI asks all its questions at once, or writes before I say "draft it".</strong></summary>
             <div class="flag-body">
-              <p>Open your repository on <code>github.com</code> - everything you uploaded is there, even if your computer copy went missing. Download a folder from there if you need it.</p>
+              <p>Say: <em>"One question at a time, please - and do not write anything until I say draft it."</em> Telling the AI to slow down is normal.</p>
+            </div>
+          </details>
+          <details class="flag">
+            <summary><strong>The draft says things I never said, or the AI rewrote my words.</strong></summary>
+            <div class="flag-body">
+              <p>Delete what you did not say. For the page itself, tell the AI: <em>"Use my words exactly as I gave them. Here they are again"</em> - and paste them from your notes.</p>
+            </div>
+          </details>
+          <details class="flag">
+            <summary><strong>I cannot think of a specific moment.</strong></summary>
+            <div class="flag-body">
+              <p>Open your repository on <code>github.com</code> and look at your first three apps, and your lab reports. Somewhere in there is a moment you remember - the first time a page worked, or the first time it did not.</p>
+            </div>
+          </details>
+          <details class="flag">
+            <summary><strong>A screenshot shows as a broken picture.</strong></summary>
+            <div class="flag-body">
+              <p>Compare the file name in the code with the one in your <code>images</code> folder on GitHub, letter by letter - <code>Weather.png</code>, <code>weather.png</code> and <code>weather.PNG</code> are three different files. Check there is no slash at the start of the address, and that the <code>images</code> folder actually uploaded.</p>
+            </div>
+          </details>
+          <details class="flag">
+            <summary><strong>A link works on my computer but not on <code>github.io</code>.</strong></summary>
+            <div class="flag-body">
+              <p>The capital letters probably differ. Your computer may not care that <code>Weather</code> and <code>weather</code> are different; GitHub does. Make the link match the folder name on GitHub exactly.</p>
+            </div>
+          </details>
+          <details class="flag">
+            <summary><strong>My site still shows the old hub.</strong></summary>
+            <div class="flag-body">
+              <p>Wait a minute or two, then reload. If it still shows the old page, open <code>index.html</code> on GitHub and check your new page is really there - the commit may not have gone through.</p>
             </div>
           </details>
           <details class="flag">
             <summary><strong>An old app does not work any more.</strong></summary>
             <div class="flag-body">
-              <p>Check the Console for a red line. Old apps sometimes used a library address or an API that has changed. Either fix it with the AI, or leave it in the <em>Everything else</em> list with an honest note - <em>"stopped working when the library changed"</em> is a real story.</p>
+              <p>Check the Console for a red line - a library or an API it used may have changed. Fix it with the AI, or keep it in <em>Everything else</em> with an honest note. <em>"Stopped working when the library changed"</em> is a real story.</p>
             </div>
           </details>
           <details class="flag">
-            <summary><strong>My screenshot is huge.</strong></summary>
+            <summary><strong>I found something private in my repository.</strong></summary>
             <div class="flag-body">
-              <p>A full-screen screenshot on a big monitor can be several megabytes. Crop it to just the app. If it is still over about half a megabyte, open it and save it smaller - or ask the AI how to shrink a picture on your kind of computer.</p>
-            </div>
-          </details>
-          <details class="flag">
-            <summary><strong>The screenshot shortcut does nothing.</strong></summary>
-            <div class="flag-body">
-              <p>Some school or work computers turn it off. Use the Snipping Tool (Windows) or Screenshot app (Mac) from the Start menu or Launchpad instead.</p>
+              <p>Delete the file on GitHub, then tell your instructor: deleted files stay in the history, and there are ways to remove them properly. If a password was in it, change that password straight away.</p>
             </div>
           </details>
 
@@ -1262,19 +1380,19 @@ THINGS THAT BROKE (any app, any chapter - for my stories and reflection)</pre>
         </div>
         <div class="step-body" id="body-4" hidden>
           <div class="q">
-            <p><strong>Which app was hardest to leave out, and why did you leave it out anyway?</strong></p>
+            <p><strong>Why do the prompts say "do not add anything I did not tell you"?</strong></p>
             <button class="btn quiet reveal" aria-expanded="false" aria-controls="ans-1">Show answer</button>
-            <div class="answer" id="ans-1" hidden>There is usually one you love that does not quite earn its place - it is too similar to another, or it only works on your laptop, or it would take a paragraph to explain. Leaving it in the <em>Everything else</em> list is not a judgment on the app. It is you deciding what a stranger should see in thirty seconds. That decision is the skill.</div>
+            <div class="answer" id="ans-1" hidden>Because an AI asked to write a story will happily make one up. Ask it for <em>what broke</em> without enough detail and it will invent a plausible bug - and it will sound true. On a portfolio, an invented story is worse than no story: the first time somebody asks you about it, you cannot answer. That is the hallucination from the AI Studio chapter, pointed at you.</div>
           </div>
           <div class="q">
-            <p><strong>Open the app you built first. What do you notice now that you would not have noticed then?</strong></p>
+            <p><strong>What did <em>you</em> do that the AI could not have done?</strong></p>
             <button class="btn quiet reveal" aria-expanded="false" aria-controls="ans-2">Show answer</button>
-            <div class="answer" id="ans-2" hidden>Probably a lot: a button too small for a thumb, no label on a box, a color that fails contrast, no way to tell it is loading. You did not know those words in the first week. The gap between what you see now and what you saw then is the best evidence you have of what you learned - write it down for your reflection.</div>
+            <div class="answer" id="ans-2" hidden>Decide what to build, and for whom. Notice that something was wrong. Describe it clearly enough to get it fixed. Check the result against reality. Choose what not to show. Every one of those is in your apps, and none of them is in the code. That is what <em>"building with AI"</em> actually means - and it is worth saying on your portfolio.</div>
           </div>
           <div class="q">
-            <p><strong>Why keep the notes file outside your <code>vibe-coding</code> folder?</strong></p>
+            <p><strong>Your old hub is "in the history". Why does that matter for privacy?</strong></p>
             <button class="btn quiet reveal" aria-expanded="false" aria-controls="ans-3">Show answer</button>
-            <div class="answer" id="ans-3" hidden>Because it is easy to drag a whole folder onto GitHub without looking inside it. Anything in <code>vibe-coding</code> is one drag away from being public - and on GitHub, deleting it later does not remove it from the history. Notes, drafts and private lists belong somewhere that never gets uploaded.</div>
+            <div class="answer" id="ans-3" hidden>Open <code>index.html</code> on GitHub and click <strong>History</strong>: every version you ever committed is there, with its date. That is how your old hub survives - and it is also why nothing private should ever go into your repository. Deleting a file later does not remove it from the history. It is the reason your notes live on your Desktop.</div>
           </div>
         </div>
       </section>
@@ -1289,12 +1407,11 @@ THINGS THAT BROKE (any app, any chapter - for my stories and reflection)</pre>
           <button class="btn mark" aria-pressed="false">Mark done</button>
         </div>
         <div class="step-body" id="body-5" hidden>
-          <p>Some of your apps have aged since you built them. Pick one featured app and make it a little better before you show it off - with what you know now:</p>
+          <p>Make the first screen work hard. Open your portfolio, count to five, and close it. Could a stranger say what you build and name one of your apps? If not:</p>
           <div class="prompt">
-            <button class="btn copy" data-copy="prompt-2">Copy prompt</button>
-            <pre id="prompt-2">Look at this app with fresh eyes. List up to five small improvements you would make for accessibility, phone use, and clarity, in plain language. Do not change anything yet - I will choose which ones I want.</pre>
+            <button class="btn copy" data-copy="prompt-5">Copy prompt</button>
+            <pre id="prompt-5">Make the first screen of my page work harder: my name, my one-sentence introduction, and my first featured app should all be visible on a laptop without scrolling. Do not change any of my words. Keep everything else exactly the same.</pre>
           </div>
-          <p>Paste the app's code after it. Choose one or two of its suggestions, ask for just those, test, and upload the folder again.</p>
         </div>
       </section>
       <!-- ============ 6 - GROW IT (OPTIONAL) ============ -->
@@ -1309,8 +1426,10 @@ THINGS THAT BROKE (any app, any chapter - for my stories and reflection)</pre>
         </div>
         <div class="step-body" id="body-6" hidden>
           <ul>
-            <li><strong>A short video instead of a screenshot.</strong> For a game or a camera app, a five-second screen recording shows more than a still. Most computers have a built-in screen recorder. Keep it short - videos are big.</li>
-            <li><strong>A before and after.</strong> If an app changed a lot - the quiz before and after the storage chapter, say - take a screenshot of each version. That pair tells a story on its own.</li>
+            <li><strong>Polish one old app first.</strong> Ask the AI to <em>"list up to five small improvements for accessibility, phone use and clarity - do not change anything yet"</em>, pick one or two, and fix them before you feature the app.</li>
+            <li><strong>A QR code to your portfolio.</strong> Your very first app made QR codes. Make one that points here, for a résumé or a business card.</li>
+            <li><strong>A letter to the next class.</strong> Add a short paragraph to your reflection for somebody just starting this course.</li>
+            <li><strong>Put the address to work</strong>: your email signature, a professional profile, a résumé.</li>
           </ul>
         </div>
       </section>
@@ -1326,8 +1445,9 @@ THINGS THAT BROKE (any app, any chapter - for my stories and reflection)</pre>
         </div>
         <div class="step-body" id="body-7" hidden>
           <ul>
-            <li>Your <strong>notes file</strong> on your Desktop has every app, your featured list with reasons, alt text, and a list of things that broke.</li>
-            <li>Your <strong>screenshots</strong> are in <code>vibe-coding/images</code>. Nothing is uploaded yet.</li>
+            <li>Your <strong>portfolio</strong> is your site's front page - checked, online, and yours to keep at the same address for as long as your GitHub account lasts.</li>
+            <li>Your <strong>notes file</strong> stays on your Desktop.</li>
+            <li><strong>Fill in the lab report below.</strong> This is the chapter's only lab - and the last one of the course.</li>
           </ul>
         </div>
       </section>
@@ -1336,9 +1456,43 @@ THINGS THAT BROKE (any app, any chapter - for my stories and reflection)</pre>
 
     <section class="panel" aria-labelledby="dod-title">
       <h2 id="dod-title">Definition of Done</h2>
-      <p>You have a list of every app you built, three to five chosen to feature with a reason for each, a screenshot of each featured app in an images folder at the top of your vibe-coding folder, and a notes file that stays on your computer.</p>
+      <p>Your site address shows your new portfolio - three to five featured apps, each with a screenshot, alt text and its four-part story, your reflection under at least four headings, a line on how the apps were built, and a list of your other apps - all in your own words, and it passes every check on your checklist, including one other person looking at it.</p>
     </section>
 
+    <!-- ============ LAB REPORT (this lab is the chapter's anchor) ============ -->
+    <section class="panel" id="report" aria-labelledby="report-title">
+      <h2 id="report-title">Lab report</h2>
+      <p class="intro">A few sentences each. Your answers save on this device as you type, so you can come back. When you’re done, <strong>Preview and save as PDF</strong> and hand that in.</p>
+      <div class="field">
+        <label for="r-name">Your name</label>
+        <input type="text" id="r-name" autocomplete="name">
+      </div>
+      <div class="field">
+        <label for="r-url">Link to your lab <span class="help">- the address of the live page</span></label>
+        <input type="url" id="r-url" placeholder="https://" inputmode="url">
+      </div>
+      <div class="field">
+        <label for="r-q1">What did you learn in this chapter that you didn’t know before?</label>
+        <textarea id="r-q1"></textarea>
+      </div>
+      <div class="field">
+        <label for="r-q2">What did the AI get wrong, or not quite right, and how did you catch it?</label>
+        <textarea id="r-q2"></textarea>
+      </div>
+      <div class="field">
+        <label for="r-q3">Which app did you put first on your portfolio, and why? Look back at your answer in the hub lab - did your answer change?</label>
+        <textarea id="r-q3"></textarea>
+      </div>
+      <div class="field">
+        <label for="r-q4">What is one thing you know how to do now that you could not do in the first week, and where on your portfolio can a visitor see it?</label>
+        <textarea id="r-q4"></textarea>
+      </div>
+      <div class="actions">
+        <button class="btn solid" id="report-print-btn">Preview and save as PDF</button>
+        <button class="btn quiet" id="report-clear">Clear answers</button>
+        <span class="saved" id="report-saved" aria-live="polite"></span>
+      </div>
+    </section>
 
 
     <!-- SUBMIT CARD - hidden until it has a link. The Brightspace embed snippet (README)
